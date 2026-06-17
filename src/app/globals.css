@@ -13,6 +13,7 @@
   --font-heading: var(--font-headline);
   --color-pcr-primary: var(--pcr-primary);
   --color-pcr-primary-container: var(--pcr-primary-container);
+  --color-pcr-frame-primary-bg: var(--pcr-frame-primary-bg);
   --color-pcr-frame-border: var(--pcr-frame-border);
   --color-pcr-on-surface-variant: var(--pcr-on-surface-variant);
   --color-pcr-error: var(--pcr-error);
