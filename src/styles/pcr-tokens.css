@@ -1,0 +1,18 @@
+:root {
+  --pcr-primary: #004ae7;
+  --pcr-primary-container: #001b3d;
+  --pcr-secondary: #3666ff;
+  --pcr-surface: #faf9fc;
+  --pcr-on-surface: #1b1b1e;
+  --pcr-on-surface-variant: #44474e;
+  --pcr-frame-border: #e5e7eb;
+  --pcr-outline-variant: #c4c6cf;
+  --pcr-outline: #74777f;
+  --pcr-error: #ba1a1a;
+  --pcr-background: #ffffff;
+  --pcr-surface-muted: #f9f9f8;
+  --pcr-surface-container-highest: #e3e2e5;
+  --pcr-text-body: #4b5563;
+  --pcr-page-max-width: 1200px;
+  --pcr-gutter: 24px;
+}

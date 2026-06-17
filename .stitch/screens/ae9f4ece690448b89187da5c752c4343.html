@@ -1,0 +1,271 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>CertifyPro | Professional Certification Reminder</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#0054d6",
+                        "primary-container": "#0066ff",
+                        "on-primary-container": "#ffffff",
+                        "background": "#f8f9fc",
+                        "surface": "#ffffff",
+                        "surface-container": "#ffffff",
+                        "surface-container-low": "#ffffff",
+                        "surface-container-high": "#f1f3f9",
+                        "surface-container-highest": "#e8ebf2",
+                        "on-surface": "#1a1c21",
+                        "on-surface-variant": "#44474e",
+                        "outline": "#74777f",
+                        "outline-variant": "#c4c6cf",
+                        "frame-border": "#dadce0",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#e1e2ec"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-desktop": "40px",
+                        "margin-mobile": "16px",
+                        "container-max": "1440px",
+                        "page-max-width": "1200px",
+                        "frame-gap": "48px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["JetBrains Mono"],
+                        "label-md": ["JetBrains Mono"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Geist"],
+                        "body-sm": ["Inter"],
+                        "headline-md": ["Geist"],
+                        "headline-sm": ["Geist"],
+                        "headline-lg-mobile": ["Geist"],
+                        "body-md": ["Inter"],
+                        "code-sm": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "500"}],
+                        "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                        "headline-sm": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "code-sm": ["13px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .dashed-frame-left {
+            position: fixed;
+            left: calc(50% - 600px);
+            top: 0;
+            bottom: 0;
+            width: 1px;
+            border-left: 1px dashed #c4c6cf;
+            z-index: -1;
+        }
+        .dashed-frame-right {
+            position: fixed;
+            right: calc(50% - 600px);
+            top: 0;
+            bottom: 0;
+            width: 1px;
+            border-right: 1px dashed #c4c6cf;
+            z-index: -1;
+        }
+        @media (max-width: 1200px) {
+            .dashed-frame-left { left: 16px; }
+            .dashed-frame-right { right: 16px; }
+        }
+        .certification-card:hover {
+            border-color: #0066ff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-white text-on-surface font-body-md selection:bg-primary/20">
+<div class="dashed-frame-left"></div>
+<div class="dashed-frame-right"></div>
+<header class="bg-white sticky top-0 z-50 border-b border-frame-border shadow-sm"><div class="max-w-page-max-width mx-auto px-gutter flex justify-between items-center h-16">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2">
+<img alt="CertifyPro Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLvFplokdtnCEboZFdUMdDqVhiD4V2m3cwE8PXOvcw4Y5vFMbtokopyL-L1CPYuVDdXrAys2avWoQJ6vcHzhfIwms8s0XZYAlTuT96aFZwSRdU5fTyHo9YF9jvKN5jsrd_9Qn8N6AmFlQPQAzKN9B9rD8jG4ys8MmH_AwYfqYzPgYcBqdJohPNtplvWY-MwYSVmYQIyyi4dzhwox9xRqklhIehmhxEPRU_o2AEIGv5LsCeHO7_19iBGgwhg">
+<div class="flex flex-col">
+<span class="font-headline-md text-[22px] text-on-surface font-bold leading-none">PCR</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-wider">Professional Certification Reminder</span>
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-label-md text-primary border-b-2 border-primary pb-1" href="#">Home</a>
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Members Area</a>
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">About</a>
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined cursor-pointer hover:bg-surface-container-high p-2 rounded-full transition-all">notifications</span>
+<span class="material-symbols-outlined cursor-pointer hover:bg-surface-container-high p-2 rounded-full transition-all">settings</span>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant">
+<img alt="User profile photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwNUbuIOEMYUSUNVXiEPLIgcSM7FQcpUHVHhZnjLJzH8xWmGPF8YYrwzSNUer1_U_Pkber4pwtfBylcSy97jToqr9BUZSmAT3KwmEsSbwEYb7h5Yoou1u0wbV8TvGlqe0QirnpsbgR_Oo6H65QVWSar_2HsWJfnGIwbdsWeqXRqlfWznl2WBa6UmlSRdaHaoTrOJeEy5pMvub5gWVlnPg9vAHgbGfgxzD4R9tX7tcivL3L-B2bNG6nn0HCDWg_2OKWwWPCvuakctI">
+</div>
+</div>
+</div></header>
+<main class="min-h-screen pt-8 pb-frame-gap">
+<div class="max-w-page-max-width mx-auto px-gutter">
+<section class="mb-12 relative overflow-hidden rounded-xl bg-white border border-outline-variant p-12 shadow-sm">
+<div class="relative z-10 flex flex-col md:flex-row justify-between items-end gap-6">
+<div>
+<h1 class="font-headline-lg text-headline-lg mb-4 text-on-surface">Professional Certification Reminder</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Manage and monitor your professional credentials with precision. Automated reminders and centralized compliance tracking for the modern professional.</p>
+</div>
+<div class="bg-background/80 backdrop-blur-md p-6 rounded border border-outline-variant text-right max-w-sm">
+<blockquote class="italic text-primary font-body-md text-body-md mb-2">"As each has received a gift, use it to serve one another, as good stewards of God's varied grace."</blockquote>
+<cite class="font-label-sm text-label-sm opacity-70 text-on-surface-variant">— 1 Peter 4:10</cite>
+</div>
+</div>
+</section>
+<div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-4">
+<h2 class="font-headline-md text-headline-md text-on-surface">Active Compliance Portfolio</h2>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 px-4 py-2 bg-white border border-outline-variant text-on-surface hover:bg-surface-container-high transition-colors font-label-md">
+<span class="material-symbols-outlined text-[18px]">sort</span> Sort
+                    </button>
+<button class="flex items-center gap-2 px-6 py-2 bg-primary text-white font-bold hover:bg-primary/90 transition-opacity shadow-sm font-label-md">
+<span class="material-symbols-outlined text-[18px]">upload_file</span> Upload Certification
+                    </button>
+</div>
+</div>
+<div class="flex border-b border-frame-border mb-8 gap-8 overflow-x-auto">
+<button class="pb-4 px-2 font-label-md uppercase text-primary border-b-2 border-primary transition-all whitespace-nowrap">
+                    Core Certifications
+                </button>
+<button class="pb-4 px-2 font-label-md uppercase text-on-surface-variant hover:text-primary transition-all whitespace-nowrap">
+                    Operational Licenses
+                </button>
+<button class="pb-4 px-2 font-label-md uppercase text-on-surface-variant hover:text-primary transition-all whitespace-nowrap">
+                    Continuing Education units (CEUs)
+                </button>
+</div>
+<section class="mb-12">
+<div class="bg-surface-container-highest text-on-surface px-6 py-3 flex justify-between items-center border-l-4 border-primary">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<h3 class="font-label-md uppercase tracking-[0.2em]">Core Certifications</h3>
+</div>
+<span class="font-label-sm opacity-60">TOTAL ACTIVE: 2</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+<div class="certification-card bg-white border border-frame-border p-6 transition-all">
+<div class="flex justify-between items-start mb-4">
+<span class="px-2 py-1 bg-green-100 text-green-700 text-[10px] font-bold uppercase tracking-wider rounded border border-green-200">Active</span>
+<span class="material-symbols-outlined text-outline cursor-pointer hover:text-on-surface">more_vert</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-2 text-on-surface">Registered Nurse (RN) - ACLS Certified</h4>
+<p class="font-body-sm text-on-surface-variant mb-6">Certification ID: #SE-9982-X</p>
+<div class="pt-4 border-t border-dashed border-frame-border flex justify-between items-end">
+<div>
+<p class="text-[10px] uppercase text-outline font-bold">Expiration Date</p>
+<p class="font-label-md text-primary">OCT 14, 2025</p>
+</div>
+<button class="text-primary font-bold text-label-md flex items-center gap-1 hover:underline">
+                                Details <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="certification-card bg-white border border-frame-border p-6 transition-all">
+<div class="flex justify-between items-start mb-4">
+<span class="px-2 py-1 bg-orange-100 text-orange-700 text-[10px] font-bold uppercase tracking-wider rounded border border-orange-200">Renewal Due</span>
+<span class="material-symbols-outlined text-outline cursor-pointer hover:text-on-surface">more_vert</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-2 text-on-surface">Certified Pediatric Nurse (CPN)</h4>
+<p class="font-body-sm text-on-surface-variant mb-6">Certification ID: #CE-2023-B</p>
+<div class="pt-4 border-t border-dashed border-frame-border flex justify-between items-end">
+<div>
+<p class="text-[10px] uppercase text-outline font-bold">Expiration Date</p>
+<p class="font-label-md text-error">NOV 02, 2024</p>
+</div>
+<button class="text-primary font-bold text-label-md flex items-center gap-1 hover:underline">
+                                Details <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="border border-dashed border-outline-variant bg-white p-6 flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-4xl mb-2 group-hover:scale-110 transition-transform text-primary">add_circle</span>
+<p class="font-label-md">Register New Certification</p>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="bg-white text-on-surface border-t border-frame-border py-12 relative z-10"><div class="max-w-page-max-width mx-auto px-gutter"><div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-12">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-3">
+<img alt="PCR Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLvFplokdtnCEboZFdUMdDqVhiD4V2m3cwE8PXOvcw4Y5vFMbtokopyL-L1CPYuVDdXrAys2avWoQJ6vcHzhfIwms8s0XZYAlTuT96aFZwSRdU5fTyHo9YF9jvKN5jsrd_9Qn8N6AmFlQPQAzKN9B9rD8jG4ys8MmH_AwYfqYzPgYcBqdJohPNtplvWY-MwYSVmYQIyyi4dzhwox9xRqklhIehmhxEPRU_o2AEIGv5LsCeHO7_19iBGgwhg">
+<div class="flex flex-col">
+<span class="font-headline-sm text-on-surface font-bold leading-none">PCR</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-wider">Professional Certification Reminder</span>
+</div>
+</div>
+<p class="font-body-sm text-on-surface-variant max-w-sm">
+        Empowering professionals with automated compliance tracking and credential management through technical precision.
+      </p>
+</div>
+<div class="grid grid-cols-2 gap-12 md:gap-24">
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-on-surface uppercase tracking-widest border-b border-frame-border pb-2">Legal</h4>
+<nav class="flex flex-col gap-3">
+<a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Cookie Policy</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-on-surface uppercase tracking-widest border-b border-frame-border pb-2">Resources</h4>
+<nav class="flex flex-col gap-3">
+<a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Compliance Standards</a>
+<a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Support Center</a>
+<a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">API Documentation</a>
+</nav>
+</div>
+</div>
+</div>
+<div class="pt-12 border-t border-frame-border">
+<div class="flex flex-col items-center text-center gap-8">
+<div class="max-w-2xl">
+<p class="italic text-on-surface-variant font-body-md mb-3">"As each has received a gift, use it to serve one another, as good stewards of God's varied grace."</p>
+<span class="font-label-sm text-primary tracking-widest uppercase">1 Peter 4:10</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<p class="font-label-sm text-on-surface-variant/70">
+          © 2024 Professional Certification Reminder. All rights reserved.
+        </p>
+<div class="flex gap-4 text-outline">
+<span class="material-symbols-outlined text-sm cursor-pointer hover:text-on-surface transition-colors">language</span>
+<span class="material-symbols-outlined text-sm cursor-pointer hover:text-on-surface transition-colors">shield</span>
+</div>
+</div>
+</div>
+</div></div></footer>
+<script>
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                if(link.getAttribute('href') === '#') e.preventDefault();
+            });
+        });
+    </script>
+</body></html>

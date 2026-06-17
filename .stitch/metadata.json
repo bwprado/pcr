@@ -1,0 +1,9 @@
+{
+  "projectId": "4325224652410150089",
+  "title": "Certification Document UI Redesign",
+  "screens": {
+    "dashboard": "ae9f4ece690448b89187da5c752c4343",
+    "editDialog": "fbf60376b5d3489dad7ed9076dce2394",
+    "uploadDialog": "91272ed1c6684f009d40f25b53bc1c73"
+  }
+}
