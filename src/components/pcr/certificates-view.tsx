@@ -10,9 +10,6 @@ import { CertificateEditDialog } from '@/components/pcr/certificate-edit-dialog'
 import { CertificatesToolbar } from '@/components/pcr/certificates-toolbar'
 import { DashedFrame } from '@/components/pcr/dashed-frame'
 import { HeroSection } from '@/components/pcr/hero-section'
-import { PcrFooter } from '@/components/pcr/pcr-footer'
-import { PcrFrameThemeProvider } from '@/components/pcr/pcr-frame-theme'
-import { PcrHeader } from '@/components/pcr/pcr-header'
 import { UploadCertificateDialog } from '@/components/pcr/upload-certificate-dialog'
 
 export function CertificatesView() {
@@ -55,33 +52,29 @@ export function CertificatesView() {
   return (
     <>
       <DashedFrame />
-      <PcrFrameThemeProvider>
-        <PcrHeader />
-        <main className="pb-12 pt-8">
-          <div className="relative z-10 mx-auto max-w-(--pcr-page-max-width) px-(--pcr-gutter)">
-            <HeroSection />
-            <CertificatesToolbar onUploadClick={openUploadDialog} />
-            <CategoryTabs active={activeCategory} onChange={setActiveCategory} />
-            <CategorySection
-              category={activeCategory}
-              count={filteredCertificates.length}
-              onAddClick={openUploadDialog}
-            >
-              {filteredCertificates.map((certificate) => (
-                <CertificateCard
-                  key={certificate.id}
-                  certificate={certificate}
-                  onClick={() => {
-                    setSelectedCertificate(certificate)
-                    setEditOpen(true)
-                  }}
-                />
-              ))}
-            </CategorySection>
-          </div>
-        </main>
-        <PcrFooter />
-      </PcrFrameThemeProvider>
+      <main className="pb-12 pt-8">
+        <div className="relative z-10 mx-auto max-w-(--pcr-page-max-width) px-(--pcr-gutter)">
+          <HeroSection />
+          <CertificatesToolbar onUploadClick={openUploadDialog} />
+          <CategoryTabs active={activeCategory} onChange={setActiveCategory} />
+          <CategorySection
+            category={activeCategory}
+            count={filteredCertificates.length}
+            onAddClick={openUploadDialog}
+          >
+            {filteredCertificates.map((certificate) => (
+              <CertificateCard
+                key={certificate.id}
+                certificate={certificate}
+                onClick={() => {
+                  setSelectedCertificate(certificate)
+                  setEditOpen(true)
+                }}
+              />
+            ))}
+          </CategorySection>
+        </div>
+      </main>
       <CertificateEditDialog
         certificate={selectedCertificate}
         open={editOpen}
